@@ -1,0 +1,469 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap");
+:root {
+  --bg: #0e1628;
+  --bg-2: #5c6476;
+  --text: #cdd1d6;
+  --muted: #d7dadf;
+  --accent: #3ec5ff;
+  --accent-2: #00d1b2;
+  --card-bg: rgba(214, 205, 205, 0.825);
+  --line: rgba(255, 255, 255, 0.01);
+}
+[data-theme="light"] {
+  --bg: #e1e4ec;
+  --bg-2: #fff8f8;
+  --text: #a49e9e;
+  --muted: #111316;
+  --card-bg: #fff;
+  --line: rgba(0, 0, 0, 0.06);
+}
+* {
+  box-sizing: border-box;
+}
+html,
+body {
+  height: 100%;
+  margin: 0;
+  font-family: Inter, system-ui, "-apple-system", "Segoe UI", "Roboto", Arial;
+  background: var(--bg);
+  color: var(--text);
+  -webkit-font-smoothing: antialiased;
+}
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.navbar-theme {
+  background: linear-gradient(
+    180deg,
+    rgba(10, 16, 26, 0.1),
+    rgba(10, 16, 26, 0.1)
+  );
+  border-bottom: 1px solid var(--line);
+  backdrop-filter: blur(6px);
+  padding: 0.75rem 0;
+  z-index: 1100;
+  position: fixed !important;
+}
+.navbar-toggler-icon {
+  color: var(--accent);
+  width: 10px;
+
+  align-content: center;
+  border-radius: 2px;
+}
+.navbar {
+  background: #413e3e;
+  height: 44px;
+}
+.brand-title {
+  font-weight: 700;
+  font-size: 1.05rem;
+  color: var(--muted);
+}
+.brand-sub {
+  color: var(--accent);
+  font-weight: 600;
+}
+.navbar .nav-link {
+  color: var(--text);
+  padding: 0.4rem 0.6rem;
+  font-size: 1.5rem;
+}
+.navbar .nav-link.active,
+.navbar .nav-link:hover {
+  color: var(--accent);
+  opacity: 1;
+}
+.theme-toggle {
+  background: transparent;
+  border: 0;
+  color: var(--text);
+  padding: 0.4rem 0.6rem;
+  border-radius: 0.4rem;
+  cursor: pointer;
+}
+.hero {
+  min-height: 69vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(180deg, rgba(3, 8, 18, 0.4), rgba(3, 8, 18, 0.25)),
+    url("../assets/con-header.jpg") center/cover no-repeat;
+  color: var(--text);
+  text-align: center;
+  padding: 6rem 0 4rem;
+}
+.hero h1 {
+  font-size: 2.4rem;
+  margin-bottom: 0.4rem;
+}
+.btn-accent {
+  background: linear-gradient(90deg, var(--accent), var(--accent-2));
+  border: 0;
+  color: #04111a;
+  padding: 0.6rem 1rem;
+  border-radius: 0.6rem;
+  box-shadow: 0 10px 28px rgba(30, 60, 90, 0.12);
+}
+.btn-outline-accent {
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  color: var(--accent);
+  background: transparent;
+  padding: 0.45rem 0.75rem;
+  border-radius: 0.45rem;
+}
+.section {
+  padding: 44px 0;
+}
+.kpi {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+  padding: 1rem;
+  border: 1px dashed var(--line);
+  border-radius: 1rem;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.01), transparent);
+}
+.card {
+  border-radius: 1rem;
+  background: var(--card-bg);
+  border: 1px solid var(--line);
+  overflow: hidden;
+  box-shadow: 0 12px 30px rgba(2, 6, 23, 0.25);
+}
+.card .card-img-top {
+  height: 220px;
+  object-fit: cover;
+}
+.destination-card .price {
+  position: absolute;
+  right: 12px;
+  top: 12px;
+  background: linear-gradient(90deg, var(--accent), var(--accent-2));
+  color: #06101b;
+  padding: 0.35rem 0.6rem;
+  border-radius: 0.5rem;
+}
+.reveal {
+  opacity: 0;
+  transform: translateY(16px);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+.revealed {
+  opacity: 1;
+  transform: none;
+}
+.section-title {
+  display: inline-block;
+  position: relative;
+}
+.section-title::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -8px;
+  width: 48%;
+  height: 4px;
+  background: linear-gradient(90deg, var(--accent), var(--accent-2));
+  border-radius: 3px;
+}
+.site-footer {
+  background: linear-gradient(180deg, var(--bg-2), var(--bg));
+  padding: 2.2rem 0;
+  border-top: 1px solid var(--line);
+  color: var(--text);
+  margin-top: 3rem;
+  border-radius: 15px;
+}
+.site-footer .social-icons a {
+  display: inline-flex;
+  width: 50px;
+  height: 40px;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px;
+  margin-right: 0.5rem;
+  border: 1px solid var(--line);
+  background: transparent;
+  transition: transform 0.18s ease, background 0.18s ease;
+}
+.site-footer .social-icons a:hover {
+  transform: translateY(-4px);
+  background: linear-gradient(90deg, var(--accent), var(--accent-2));
+  color: #04111a;
+  border-color: transparent;
+}
+.feature-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.4rem 0.6rem;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.55);
+  border: 1px solid var(--line);
+  cursor: pointer;
+  transition: transform 0.18s ease;
+}
+.feature-pill:hover {
+  transform: translateY(-3px);
+}
+#toast-container {
+  position: fixed;
+  top: 1rem;
+  right: 1rem;
+  z-index: 2200;
+}
+/* .swiper {
+  width: 100%;
+  padding: 18px 0;
+}
+.swiper-slide {
+  border-radius: 12px;
+  overflow: hidden;
+  height: 320px;
+  background: #06101b;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.swiper-slide img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+} */
+@media (max-width: 991.98px) {
+  .navbar .collapse {
+    position: absolute;
+    inset: 56px 8px 8px 8px;
+    background: linear-gradient(
+      180deg,
+      rgba(11, 18, 30, 0.55),
+      rgba(11, 18, 30, 0.6)
+    );
+    backdrop-filter: blur(8px);
+    padding: 1rem;
+    border-radius: 0.6rem;
+    z-index: 1150;
+  }
+  .navbar .nav-link {
+    padding: 0.6rem 0;
+  }
+}
+.was-validated .form-control:invalid,
+.form-control.is-invalid {
+  border-color: #ff6b6b !important;
+  box-shadow: 0 0 0 0.15rem rgba(255, 107, 107, 0);
+}
+.was-validated .form-control:valid,
+.form-control.is-valid {
+  border-color: #4cd97b !important;
+  box-shadow: 0 0 0 0.12rem rgba(131, 157, 139, 0.06);
+}
+
+@keyframes floaty {
+  0% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+  100% {
+    transform: translateY(0);
+  }
+}
+.destination-detail img {
+  animation: floaty 6s ease-in-out infinite;
+}
+
+/* Sticky navbar */
+.navbar.fixed-top {
+  backdrop-filter: blur(8px);
+  background: rgba(0, 0, 0, 0.5);
+  transition: background 0.3s ease;
+}
+[data-theme="light"] .navbar.fixed-top {
+  background: rgba(255, 255, 255, 0);
+}
+
+/* Footer background with world map */
+.site-footer {
+  position: relative;
+  background: linear-gradient(180deg, var(--bg-2), var(--bg));
+  color: var(--text);
+  overflow: hidden;
+}
+.site-footer::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: url("../assets/dest-3.jpg") center/contain no-repeat;
+  opacity: 0.05;
+  pointer-events: none;
+}
+
+/* Newsletter input */
+.newsletter-input {
+  max-width: 300px;
+}
+
+/* Hover glow for social icons */
+.site-footer .social-icons a:hover {
+  box-shadow: 0 0 8px var(--accent);
+}
+
+/* Footer buttons */
+.site-footer .footer-btns .btn {
+  margin-top: 0.5rem;
+  margin-right: 0.5rem;
+}
+
+/* --- navbar and toggler fixes for theme visibility --- */
+.navbar-theme {
+  background: var(--card-bg);
+  border-bottom: 1px solid var(--line);
+  backdrop-filter: blur(6px);
+  padding: 0.75rem 0;
+  z-index: 1100;
+  position: relative;
+  box-shadow: 0 6px 18px rgba(2, 6, 23, 0.06);
+}
+.navbar-toggler {
+  background: transparent;
+  border: 0.5px solid var(--line);
+  padding: 6px 8px;
+  border-radius: 8px;
+}
+.navbar-toggler-icon i {
+  color: var(--text) !important;
+  font-size: 1.05rem;
+}
+.logo-icon {
+  color: var(--accent);
+}
+.navbar .nav-link {
+  color: var(--text);
+}
+.toast-custom {
+  min-width: 260px;
+  padding: 12px 14px;
+  border-radius: 10px;
+  box-shadow: 0 10px 28px rgba(2, 6, 23, 0.08);
+  background: linear-gradient(180deg, var(--accent));
+  color: var(--card-bg);
+  border: 1px solid var(--bg-2);
+}
+
+/* START: navbar-fix (mobile collapse in-flow + constrained width) */
+
+@media (max-width: 991.98px) {
+  .navbar {
+    padding: 0.5rem 0;
+  }
+
+  .navbar .container {
+    position: relative;
+  }
+
+  /* Ensure the collapse is part of the normal flow (pushes content down)
+     and its background aligns with the container width */
+  .navbar .container > .navbar-collapse {
+    position: static !important; /* keep collapse in document flow */
+    width: 100%;
+    background: rgba(0, 0, 0, 0.62);
+    padding: 0.75rem;
+    border-radius: 10px;
+    box-sizing: border-box;
+    margin-top: 0.5rem;
+  }
+
+  .navbar .container > .navbar-collapse .navbar-nav {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    padding-left: 0;
+    margin-bottom: 0;
+  }
+
+  .navbar .container > .navbar-collapse .nav-link {
+    padding: 0.6rem 0.75rem;
+    /* color: #fff ; */
+  }
+
+  /* keep collapse background centered and limited to the container */
+  .navbar .container > .navbar-collapse {
+    max-width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
+/* END: navbar-fix */
+
+/* ===== FIXED PROJECT: Adjusted styles & media queries =====
+   What I changed:
+   - Added CSS grid helpers (kpi-grid, explore-grid) so we can rely less on Bootstrap's columns.
+   - Kept Bootstrap linked but prefer our CSS Grid/Flex for main responsive layouts.
+   - Kept WOWSlider and asset paths unchanged.
+   - Ensured navbar collapse is in-flow on small screens so it pushes content down.
+   - Comments below explain each section.
+=========================================================== */
+
+/* -- New helper: KPI grid (replaces col- structure for KPIs) */
+.kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+}
+@media (min-width: 768px) {
+  .kpi-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+/* -- Explore grid for cards (replaces col-md-6 etc when possible) */
+.explore-grid {
+  display: grid;
+  grid-template-columns: repeat(1, 1fr);
+  gap: 1rem;
+}
+@media (min-width: 576px) {
+  .explore-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (min-width: 992px) {
+  .explore-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+
+/* Make collapse part of flow inside container on small screens */
+@media (max-width: 991.98px) {
+  .navbar .container > .navbar-collapse {
+    position: static !important;
+    width: 100%;
+    background: rgba(0, 0, 0, 0.62);
+    padding: 0.75rem;
+    border-radius: 10px;
+    margin-top: 0.5rem;
+    box-sizing: border-box;
+  }
+  .navbar .container > .navbar-collapse .navbar-nav {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+}
+
+/* -- Optional: VStack cards to have consistent heights */
+.card.h-100 {
+  display: flex;
+  flex-direction: column;
+}
+.card.h-100 .card-body {
+  flex: 1;
+}
+
+

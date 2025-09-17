@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>About — GlobTrek</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+      rel="stylesheet"
+    />
+
+    <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div id="toast-container"></div>
+    <nav class="navbar navbar-expand-lg fixed-top navbar-theme">
+      <div class="container">
+        <a class="navbar-brand d-flex align-items-center" href="index.html">
+          <i class="fa-solid fa-compass me-2 logo-icon"></i
+          ><span class="brand-title">GlobTrek</span
+          ><small class="ms-2 brand-sub">Travel</small>
+        </a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#mainNav"
+          aria-controls="mainNav"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"
+            ><i class="fa-solid fa-bars"></i
+          ></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav ms-auto align-items-lg-center">
+            <li class="nav-item">
+              <a class="nav-link" href="index.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="explore.html">Explore</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="about.html">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="blog.html">Blog</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="faq.html">FAQ</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="contact.html">Contact</a>
+            </li>
+            <li class="nav-item ms-3">
+              <button
+                class="btn btn-sm btn-outline-accent"
+                data-modal="#offerModal"
+              >
+                <i class="fa-solid fa-gift me-1"></i>Offers
+              </button>
+            </li>
+            <li class="nav-item ms-2 d-none d-lg-block">
+              <button
+                class="btn btn-sm btn-accent"
+                data-modal="#subscribeModal"
+              >
+                <i class="fa-solid fa-bell me-1"></i>Subscribe
+              </button>
+            </li>
+            <li class="nav-item ms-2">
+              <button class="btn theme-toggle" aria-label="Toggle theme">
+                <i class="fa-solid fa-moon"></i>
+              </button>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <header
+      class="page-hero small-hero about"
+      style="
+        background-image: linear-gradient(
+            180deg,
+            rgba(3, 8, 18, 0.45),
+            rgba(3, 8, 18, 0.25)
+          ),
+          url('assets/con-header-2.jpg');
+      "
+    >
+      <div class="container text-center">
+        <h1 class="fw-bold">About us</h1>
+        <p class="lead text-white-50">
+          We craft meaningful journeys with local expertise and sustainability
+          in mind.
+        </p>
+      </div>
+    </header>
+    <main>
+      <!-- =================our mission=========== -->
+      <section>
+        <div class="container">
+          <h2 class="section-title">Our mission</h2>
+          <p>
+            We design authentic travel experiences supported by trusted local
+            partners.
+          </p>
+          <div class="row g-4 mt-3">
+            <div class="col-md-4">
+              <div class="card p-3 reveal">
+                <h5>Local expertise</h5>
+                <p class="small text-muted">Our networks unlock hidden gems.</p>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="card p-3 reveal">
+                <h5>Secure booking</h5>
+                <p class="small text-muted">
+                  Safe payments and reliable transfers.
+                </p>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="card p-3 reveal">
+                <h5>Attention to detail</h5>
+                <p class="small text-muted">
+                  Every day of your itinerary is carefully planned.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============Meet the team========== -->
+        <section class="section" data-aos="fade-up">
+          <div class="container">
+            <h2 class="section-title">Meet the team</h2>
+            <div class="row g-3 mt-3">
+              <div class="col-md-4">
+                <div class="card p-3 reveal text-center">
+                  <img
+                    src="assets/about.jpg"
+                    alt="Team"
+                    style="
+                      width: 100px;
+                      height: 100px;
+                      object-fit: cover;
+                      border-radius: 50%;
+                      margin: 0 auto 10px;
+                    "
+                  />
+                  <h5>Ehhab Al-Othmany</h5>
+                  <p class="small text-muted">Founder & CTO</p>
+                </div>
+              </div>
+              <div class="col-md-4">
+                <div class="card p-3 reveal text-center">
+                  <img
+                    src="assets/trending-1.jpg"
+                    alt="Team"
+                    style="
+                      width: 100px;
+                      height: 100px;
+                      object-fit: cover;
+                      border-radius: 50%;
+                      margin: 0 auto 10px;
+                    "
+                  />
+                  <h5>Majd Al-Hakimi</h5>
+                  <p class="small text-muted">Product Lead</p>
+                </div>
+              </div>
+              <div class="col-md-4">
+                <div class="card p-3 reveal text-center">
+                  <img
+                    src="assets/trending-2.jpg"
+                    alt="Team"
+                    style="
+                      width: 100px;
+                      height: 100px;
+                      object-fit: cover;
+                      border-radius: 50%;
+                      margin: 0 auto 10px;
+                    "
+                  />
+                  <h5>Khaled</h5>
+                  <p class="small text-muted">Design Lead</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <!-- ========= Certifications & Awards======== -->
+        <section class="section" data-aos="fade-up">
+        <div class="container">
+          <h2 class="section-title">Certifications & Awards</h2>
+          <div class="row g-3 mt-3">
+            <div class="col-md-4">
+              <div class="card p-3 reveal">
+                <strong>Trusted Travel Partner 2023</strong>
+                <p class="small text-muted">
+                  Awarded for service excellence in the MENA region.
+                </p>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="card p-3 reveal">
+                <strong>Sustainable Tourism Badge</strong>
+                <p class="small text-muted">
+                  Recognized for low-impact travel programs.
+                </p>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="card p-3 reveal">
+                <strong>Verified Local Guides</strong>
+                <p class="small text-muted">
+                  All our guides are certified and background-checked.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="mt-4">
+            <h5>Our Office</h5>
+            <p class="small text-muted-2">
+              Sana'a, Yemen — Proudly serving the region with local knowledge.
+            </p>
+          </div>
+        </div>
+      </section>
+      <!-- ==========Traveler testimonials========== -->
+      <section class="section" data-aos="fade-up">
+        <div class="container">
+          <h2 class="section-title">Traveler testimonials</h2>
+          <div class="row g-3 mt-3">
+            <div class="col-md-4">
+              <div class="card p-3 reveal">
+                <blockquote>
+                  “A flawless experience from start to finish.”
+                </blockquote>
+                <small class="text-muted">— Fatima A.</small>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="card p-3 reveal">
+                <blockquote>
+                  “We found hidden gems we never knew about.”
+                </blockquote>
+                <small class="text-muted">— John P.</small>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="card p-3 reveal">
+                <blockquote>
+                  “Highly recommended for custom honeymoons.”
+                </blockquote>
+                <small class="text-muted">— Lina R.</small>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Offer Modal -->
+    <div class="modal fade" id="offerModal" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <form class="needs-validation p-3" novalidate>
+            <div class="modal-header">
+              <h5 class="modal-title">Special Offer</h5>
+              <button
+                type="button"
+                class="btn-close"
+                data-bs-dismiss="modal"
+                aria-label="Close"
+              ></button>
+            </div>
+            <div class="modal-body">
+              <p>Claim your discount — limited availability.</p>
+              <div class="mb-2">
+                <label class="form-label">Name</label
+                ><input
+                  name="name"
+                  type="text"
+                  class="form-control"
+                  required
+                  minlength="3"
+                />
+              </div>
+              <div class="mb-2">
+                <label class="form-label">Phone</label
+                ><input name="phone" type="tel" class="form-control" required />
+              </div>
+            </div>
+            <div class="modal-footer">
+              <button class="btn btn-accent">Claim Offer</button>
+              <button class="btn btn-outline-secondary" data-bs-dismiss="modal">
+                Close
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+
+    <!-- Subscribe Modal -->
+    <div
+      class="modal fade"
+      id="subscribeModal"
+      tabindex="-1"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog modal-sm modal-dialog-centered">
+        <div class="modal-content">
+          <form class="needs-validation p-3" novalidate>
+            <div class="modal-header">
+              <h5 class="modal-title">Subscribe</h5>
+              <button
+                type="button"
+                class="btn-close"
+                data-bs-dismiss="modal"
+              ></button>
+            </div>
+            <div class="modal-body">
+              <div class="mb-2">
+                <label class="form-label">Email</label
+                ><input
+                  name="email"
+                  type="email"
+                  class="form-control"
+                  required
+                />
+              </div>
+            </div>
+            <div class="modal-footer">
+              <button class="btn btn-accent">Join</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+
+    <!-- 🚀 Edited version loaded successfully -->
+    <footer class="site-footer mt-5 py-4">
+      <div class="container position-relative">
+        <div class="row gy-4">
+          <div class="col-md-4">
+            <div class="d-flex align-items-center gap-2 mb-2">
+              <i class="fa-solid fa-compass text-warning fa-2x"></i>
+              <div>
+                <strong>GlobTrek</strong>
+                <div class="small text-muted">
+                  Curating journeys beyond imagination
+                </div>
+              </div>
+            </div>
+            <div class="social-icons mt-3">
+              <a href="#" data-coming="soon"
+                ><i class="fa-brands fa-instagram"></i
+              ></a>
+              <a href="#" data-coming="soon"
+                ><i class="fa-brands fa-facebook-f"></i
+              ></a>
+              <a href="#" data-coming="soon"
+                ><i class="fa-brands fa-x-twitter"></i
+              ></a>
+              <a href="#" data-coming="soon"
+                ><i class="fa-brands fa-youtube"></i
+              ></a>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <h6>Quick links</h6>
+            <ul class="list-unstyled d-flex gap-3 flex-wrap mb-2">
+              <li><a href="index.html">Home</a></li>
+              <li><a href="explore.html">Trips</a></li>
+              <li><a href="contact.html">Contact</a></li>
+              <li><a href="faq.html">FAQ</a></li>
+              <li><a href="blog.html">Blog</a></li>
+            </ul>
+            <form class="d-flex mt-2">
+              <input
+                type="email"
+                class="form-control newsletter-input me-2"
+                placeholder="Your email"
+              />
+              <button class="btn btn-accent" type="button" data-coming="soon">
+                Subscribe
+              </button>
+            </form>
+            <div class="footer-btns mt-3">
+              <a
+                href="#"
+                class="btn btn-outline-accent btn-sm"
+                data-coming="soon"
+                >Join now</a
+              >
+              <a
+                href="#"
+                class="btn btn-outline-accent btn-sm"
+                data-bs-toggle="modal"
+                data-bs-target="#offerModal"
+                >Offers</a
+              >
+            </div>
+          </div>
+          <div class="col-md-4 text-md-end small text-muted">
+            <div>Future features:</div>
+            <div class="d-flex gap-2 mt-2 justify-content-md-end flex-wrap">
+              <div class="feature-pill" data-coming="soon">
+                <i class="fa-solid fa-mobile-screen-button"></i
+                ><span>Mobile App</span>
+              </div>
+              <div class="feature-pill" data-coming="soon">
+                <i class="fa-solid fa-user-group"></i><span>Group Trips</span>
+              </div>
+            </div>
+            <div class="mt-3 text-warning">
+              © <span id="year"></span> GlobTrek
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <script>
+      document.getElementById("year") &&
+        (document.getElementById("year").textContent =
+          new Date().getFullYear());
+    </script>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>
